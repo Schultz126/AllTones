@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="800" viewBox="0 0 1120 800" role="img" aria-labelledby="title desc">
+  <title id="title">Modelo conceitual de dados do AllTones</title>
+  <desc id="desc">Usuários e bandas se relacionam por vínculos. Uma banda pode ter uma vitrine com compromissos públicos, cadastrar músicas e agendar ensaios. Música do ensaio associa um ensaio à música do repertório e registra sua posição na lista.</desc>
+  <rect width="1120" height="800" fill="#F8FAFC"/>
+  <text x="60" y="60" fill="#14233A" font-family="Segoe UI, Arial, sans-serif" font-size="33" font-weight="700">Modelo conceitual de dados</text>
+  <g fill="none" stroke="#536780" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M340 162 H420"/>
+    <path d="M700 162 H780"/>
+    <path d="M930 203 V314 H200 V370"/>
+    <path d="M560 314 V370"/>
+    <path d="M930 314 V370"/>
+    <path d="M560 527 V660"/>
+    <path d="M930 551 V702 H700"/>
+    <path d="M200 503 V660"/>
+  </g>
+  <g fill="#263B56" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">
+    <text x="351" y="151" text-anchor="middle">1</text>
+    <text x="408" y="151" text-anchor="middle">0..*</text>
+    <text x="718" y="151" text-anchor="middle">1..*</text>
+    <text x="767" y="151" text-anchor="middle">1</text>
+    <text x="944" y="231" text-anchor="start">1</text>
+    <text x="214" y="355" text-anchor="start">0..1</text>
+    <text x="574" y="355" text-anchor="start">0..*</text>
+    <text x="944" y="355" text-anchor="start">0..*</text>
+    <text x="574" y="550" text-anchor="start">1</text>
+    <text x="574" y="648" text-anchor="start">0..*</text>
+    <text x="944" y="574" text-anchor="start">1</text>
+    <text x="710" y="690" text-anchor="start">0..*</text>
+    <text x="214" y="526" text-anchor="start">1</text>
+    <text x="214" y="648" text-anchor="start">0..*</text>
+  </g>
+  <g fill="#14233A" font-family="Segoe UI, Arial, sans-serif">
+  <g transform="translate(60 118)">
+    <rect x="0" y="0" width="280" height="85" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+    <path d="M12 0 H268 Q280 0 280 12 V43 H0 V12 Q0 0 12 0 Z" fill="#DCEAF9"/>
+    <path d="M0 43 H280" stroke="#9AADC3"/>
+    <text x="17" y="28" font-size="20" font-weight="700">Usuário</text>
+    <text x="17" y="66" font-size="17">Perfil de acesso</text>
+  </g>
+  <g transform="translate(420 118)">
+    <rect x="0" y="0" width="280" height="85" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+    <path d="M12 0 H268 Q280 0 280 12 V43 H0 V12 Q0 0 12 0 Z" fill="#DCEAF9"/>
+    <path d="M0 43 H280" stroke="#9AADC3"/>
+    <text x="17" y="28" font-size="20" font-weight="700">Vínculo com a banda</text>
+    <text x="17" y="66" font-size="17">Papel na banda</text>
+  </g>
+  <g transform="translate(780 118)">
+    <rect x="0" y="0" width="280" height="85" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+    <path d="M12 0 H268 Q280 0 280 12 V43 H0 V12 Q0 0 12 0 Z" fill="#DCEAF9"/>
+    <path d="M0 43 H280" stroke="#9AADC3"/>
+    <text x="17" y="28" font-size="20" font-weight="700">Banda</text>
+    <text x="17" y="66" font-size="17">Nome</text>
+  </g>
+  <g transform="translate(60 370)">
+    <rect x="0" y="0" width="280" height="133" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+    <path d="M12 0 H268 Q280 0 280 12 V43 H0 V12 Q0 0 12 0 Z" fill="#DCEAF9"/>
+    <path d="M0 43 H280" stroke="#9AADC3"/>
+    <text x="17" y="28" font-size="20" font-weight="700">Vitrine</text>
+    <text x="17" y="66" font-size="17">Localidade</text>
+    <text x="17" y="90" font-size="17">Telefone</text>
+    <text x="17" y="114" font-size="17">Estilo musical</text>
+  </g>
+  <g transform="translate(420 370)">
+    <rect x="0" y="0" width="280" height="157" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+    <path d="M12 0 H268 Q280 0 280 12 V43 H0 V12 Q0 0 12 0 Z" fill="#DCEAF9"/>
+    <path d="M0 43 H280" stroke="#9AADC3"/>
+    <text x="17" y="28" font-size="20" font-weight="700">Ensaio</text>
+    <text x="17" y="66" font-size="17">Data e horário de início</text>
+    <text x="17" y="90" font-size="17">Duração</text>
+    <text x="17" y="114" font-size="17">Observação</text>
+    <text x="17" y="138" font-size="17">Estado</text>
+  </g>
+  <g transform="translate(780 370)">
+    <rect x="0" y="0" width="280" height="181" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+    <path d="M12 0 H268 Q280 0 280 12 V43 H0 V12 Q0 0 12 0 Z" fill="#DCEAF9"/>
+    <path d="M0 43 H280" stroke="#9AADC3"/>
+    <text x="17" y="28" font-size="20" font-weight="700">Música</text>
+    <text x="17" y="66" font-size="17">Nome e gênero</text>
+    <text x="17" y="90" font-size="17">Duração</text>
+    <text x="17" y="114" font-size="17">Artistas</text>
+    <text x="17" y="138" font-size="17">BPM</text>
+    <text x="17" y="162" font-size="17">Estado</text>
+  </g>
+  <g transform="translate(420 660)">
+    <rect x="0" y="0" width="280" height="85" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+    <path d="M12 0 H268 Q280 0 280 12 V43 H0 V12 Q0 0 12 0 Z" fill="#DCEAF9"/>
+    <path d="M0 43 H280" stroke="#9AADC3"/>
+    <text x="17" y="28" font-size="20" font-weight="700">Música do ensaio</text>
+    <text x="17" y="66" font-size="17">Posição na lista</text>
+  </g>
+  <g transform="translate(60 660)">
+    <rect width="280" height="109" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+    <path d="M12 0 H268 Q280 0 280 12 V43 H0 V12 Q0 0 12 0 Z" fill="#DCEAF9"/>
+    <path d="M0 43 H280" stroke="#9AADC3"/>
+    <text x="17" y="28" font-size="20" font-weight="700">Compromisso público</text>
+    <text x="17" y="66" font-size="17">Título, data e horário</text>
+    <text x="17" y="90" font-size="17">Descrição opcional</text>
+  </g>
+  </g>
+</svg>
