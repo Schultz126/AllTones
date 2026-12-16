@@ -1,5 +1,5 @@
 from fastapi import FastAPI 
-from app.Schemas.usuario import UsuarioCreate, UsuarioResponse
+from app.api.routes.usuarios import router
 
 
 app = FastAPI(
@@ -8,6 +8,7 @@ app = FastAPI(
     version="0.1.0"
 )
 
+app.include_router(router)
 
 @app.get("/health")
 def health_check():
@@ -20,18 +21,9 @@ def get_version():
         "version": app.version}
 
 
-@app.post("/usuarios/validar")
-def criar_usuario(usuario: UsuarioCreate):
-    # Aqui adicionar a lógica para salvar o usuário no banco de dados
-    # Por enquanto, apenas retorna os dados recebidos como resposta
-    return UsuarioResponse(
-        id=1,  
-        nome=usuario.nome,
-        email=usuario.email,
-        cidade=usuario.cidade,
-        perfil=usuario.perfil
-    )
+
 
 
 # Rodar o projeto
+# cd .\AllTones
 # python -m uvicorn app.main:app --reload
